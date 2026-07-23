@@ -1,0 +1,41 @@
+# Credentials and local provider configuration
+.env
+.env.*
+!.env.example
+
+# Python environments, caches, and build products
+.Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Generated runs and local inputs
+results/
+runs/
+logs/
+external/
+external_corpus/
+data/benchmarks/spreadsheetbench/
+
+# Local tooling and editors
+.worktrees/
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.DS_Store
+
+# Scratch files produced while testing workbook agents
+_temp*
+input.xlsx
+output.xlsx
+test_*.xlsx
+test_*.md
