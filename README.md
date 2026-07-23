@@ -8,7 +8,7 @@ packages from execution feedback. WML attributes failures to workflow-local
 mechanisms, accumulates reusable update evidence, retrieves relevant external
 knowledge, and applies targeted repairs to the skill package.
 
-![Method overview](assets/overview.png)
+[![Workflow-Localized Mechanism Learning overview](assets/workflow_wgso_editable_image_icons_math_fixed.png)](assets/workflow_wgso_editable_image_icons_math_fixed.pdf)
 
 ## Repository layout
 
