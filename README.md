@@ -86,6 +86,25 @@ Only runtime settings such as `MODEL`, `PYTHON`, `RESULTS_ROOT`,
 `CONCURRENCY`, and `GRADER_CONCURRENCY` are configurable. The seed-42 paper
 configuration is constant inside the script.
 
+## Three-seed experimental protocol
+
+The primary SpreadsheetBench results use three independent runs. The
+`master_seed` and `heldout_seed` remain fixed at `42` in every run, while the
+`training_seed` and `batch_seed` use the following values:
+
+| Run | `master_seed` | `heldout_seed` | `training_seed` | `batch_seed` |
+| --- | ---: | ---: | ---: | ---: |
+| Seed 1 | `42` | `42` | `42` | `42` |
+| Seed 2 | `42` | `42` | `39709612` | `39709612` |
+| Seed 3 | `42` | `42` | `6098178` | `6098178` |
+
+This keeps the evolution/test split unchanged and varies only the training
+subset selection and batch ordering. Unless a result is explicitly labeled as
+a single-seed diagnostic or an incomplete baseline, the three runs are
+aggregated and reported as mean ± sample standard deviation (`n=3`). The
+fixed master/held-out seed does not count as an additional experimental seed.
+The `scripts/reproduce_seed42.sh` entrypoint above reproduces Seed 1.
+
 Artifacts are written below `results/`. The final skill and its 100-example
 evaluation are placed at:
 
